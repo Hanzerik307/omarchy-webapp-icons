@@ -14,21 +14,21 @@ the rendered SVG over a PNG of the same basename.
 
 ## Install
 
-Copy this folder to the target machine and run the installer:
+Clone to the target machine and run the installer:
 
 ```bash
-scp -r webapp-theme-icons other-machine:~
-ssh other-machine bash webapp-theme-icons/install.sh
+git clone https://github.com/Hanzerik307/omarchy-webapp-icons.git
+./omarchy-webapp-icons/install.sh
 ```
 
 Or, if it's already on the machine:
 
 ```bash
 # install all icons in the package
-./webapp-theme-icons/install.sh
+./omarchy-webapp-icons/install.sh
 
 # or install specific ones
-./webapp-theme-icons/install.sh reddit twitch
+./omarchy-webapp-icons/install.sh reddit twitch
 ```
 
 The installer copies the chosen `*.svg.tpl` files into
